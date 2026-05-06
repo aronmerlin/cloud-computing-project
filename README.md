@@ -1,5 +1,15 @@
 # Cloud Computing Projekt
 
+Projekt: Cloud Computing
+
+Gruppe:
+- Aron-Merlin Schlegel
+- (ggf. weitere Namen)
+
+Git-Repository:
+https://github.com/aronmerlin/cloud-computing-project
+
+
 ## 1. Anwendung
 Es wurde eine einfache Web-Anwendung mit Node.js entwickelt, die im Browser die Nachricht "Hallo aus der Cloud" ausgibt. 
 Die Anwendung dient als Beispiel, um verschiedene Cloud-Modelle miteinander zu vergleichen.
