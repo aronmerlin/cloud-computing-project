@@ -100,3 +100,90 @@ IaaS bietet maximale Flexibilität, erfordert jedoch mehr Aufwand.
 PaaS und FaaS vereinfachen die Entwicklung erheblich. 
 Containerlösungen bieten einen Mittelweg zwischen Kontrolle und Einfachheit, während Kubernetes besonders für komplexe Anwendungen geeignet ist.
 
+# Cloud Computing Projekt
+
+## 1. Anwendung
+Es wurde eine einfache Webanwendung mit Node.js entwickelt.  
+Die Anwendung stellt mehrere HTTP-Endpunkte bereit, über die Daten gespeichert und abgerufen werden können.
+
+---
+
+## 2. Verwendete Google Cloud Dienste
+Im Rahmen des Projekts wurden verschiedene Dienste der Google Cloud Platform eingesetzt:
+
+- Compute Engine (IaaS)  
+- App Engine (PaaS)  
+- Cloud Functions (FaaS)  
+- Cloud Run (containerbasierte Ausführung)  
+- Google Kubernetes Engine (GKE)  
+- Firestore (NoSQL-Datenbank)  
+- Cloud Storage (Objektspeicher)  
+- Cloud SQL (relationale Datenbank, PostgreSQL)
+
+---
+
+## 3. IaaS – Compute Engine
+Die Anwendung wurde auf einer virtuellen Maschine bereitgestellt.  
+Die Installation und Konfiguration erfolgte manuell über SSH.  
+Der Zugriff erfolgt über die externe IP-Adresse und einen freigegebenen Port.
+
+---
+
+## 4. PaaS – App Engine
+Die Anwendung wurde auf Google App Engine deployt.  
+Die Plattform übernimmt automatisch die Skalierung sowie den Betrieb der Anwendung, sodass keine manuelle Serververwaltung notwendig ist.
+
+---
+
+## 5. FaaS – Cloud Functions
+Es wurde eine serverlose Funktion implementiert, die per HTTP-Request ausgelöst wird.  
+Die Funktion verarbeitet eine Anfrage und gibt eine einfache Textantwort zurück.
+
+---
+
+## 6. Containerbasierte Deployments
+
+### Cloud Run
+Die Anwendung wurde in einem Docker-Container bereitgestellt und als serverloser Dienst über Cloud Run ausgeführt.  
+Cloud Run übernimmt die automatische Skalierung und Ausführung der Container.
+
+### Google Kubernetes Engine (GKE)
+Zusätzlich wurde die Anwendung in einem Kubernetes-Cluster deployt.  
+Google Kubernetes Engine übernimmt dabei die Orchestrierung, Verwaltung und Skalierung der Container.
+
+---
+
+## 7. Persistenz
+
+### Firestore
+- Speicherung von Todo-Daten (NoSQL)  
+- Zugriff über HTTP-Endpunkte der Anwendung  
+
+### Cloud Storage
+- Speicherung von Dateien (z. B. Textdateien)  
+- Upload erfolgt über die Anwendung  
+
+### Cloud SQL (PostgreSQL)
+- Verwendung einer relationalen Datenbank  
+- Erstellung einer Tabelle `users`  
+- Zugriff über Node.js mittels `pg`-Bibliothek  
+
+---
+
+## 8. Vergleich der Modelle
+
+| Modell | Vorteil | Nachteil |
+|--------|--------|---------|
+| IaaS | Hohe Kontrolle über Infrastruktur | Hoher Verwaltungsaufwand |
+| PaaS | Einfache Nutzung und Deployment | Eingeschränkte Kontrolle |
+| FaaS | Keine Serververwaltung notwendig | Begrenzte Flexibilität |
+| Container (Cloud Run) | Gute Skalierbarkeit und Portabilität | Mittlerer Konfigurationsaufwand |
+| Kubernetes (GKE) | Hohe Skalierbarkeit und Flexibilität | Hoher Komplexitätsgrad |
+
+---
+
+## 9. Fazit
+Die verschiedenen Cloud-Modelle unterscheiden sich insbesondere im Grad der Kontrolle sowie im Betriebsaufwand.  
+Während IaaS eine vollständige Kontrolle über die Infrastruktur ermöglicht, bieten PaaS und FaaS eine deutlich einfachere und schnellere Bereitstellung.  
+Containerbasierte Lösungen wie Cloud Run und Kubernetes stellen einen Mittelweg dar, indem sie sowohl Flexibilität als auch Skalierbarkeit bieten.
+
